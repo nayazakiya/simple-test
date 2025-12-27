@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+
+  <title>Contact - Simple Test Site</title>
+  <meta name="description" content="Halaman contact untuk pengujian non-fungsional." />
+  <meta name="robots" content="index,follow" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <div class="brand">
+        <span class="brand__logo" aria-hidden="true">◎</span>
+        <span class="brand__name">TestSite</span>
+      </div>
+
+      <nav aria-label="Navigasi utama">
+        <ul class="nav">
+          <li><a class="nav__link" href="index.html">Home</a></li>
+          <li><a class="nav__link" href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <h1>Contact</h1>
+      <p class="lead">Halaman ini sengaja dibuat sederhana untuk demo audit usability, security scan, dan load test.</p>
+
+      <div class="card">
+        <h2 class="h3">Informasi Kontak</h2>
+        <ul class="contact-list">
+          <li><strong>Email:</strong> example@email.com</li>
+          <li><strong>Lokasi:</strong> Indonesia</li>
+          <li><strong>Jam:</strong> 09:00 - 17:00</li>
+        </ul>
+
+        <p class="small-note">
+          Kembali ke <a href="index.html">Home</a>.
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year"></span> TestSite</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
+

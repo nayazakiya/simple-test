@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+
+  <title>Simple Test Site - NFR Testing</title>
+  <meta name="description" content="Website sederhana untuk demo pengujian non-fungsional: performance, security, dan usability." />
+  <meta name="robots" content="index,follow" />
+  <link rel="canonical" href="./" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preload" href="styles.css" as="style" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Lewati ke konten utama</a>
+
+  <header class="header">
+    <div class="container header__inner">
+      <div class="brand" aria-label="Brand">
+        <span class="brand__logo" aria-hidden="true">◎</span>
+        <span class="brand__name">TestSite</span>
+      </div>
+
+      <nav aria-label="Navigasi utama">
+        <ul class="nav">
+          <li><a class="nav__link" href="index.html" aria-current="page">Home</a></li>
+          <li><a class="nav__link" href="contact.html">Contact</a></li>
+          <li><a class="nav__link" href="#features">Features</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <h1>Website Sederhana untuk Testing Non-Fungsional</h1>
+          <p class="lead">
+            Gunakan website ini untuk demo <strong>Lighthouse</strong>, <strong>Load Testing</strong>,
+            dan <strong>OWASP ZAP</strong>.
+          </p>
+
+          <div class="hero__cta">
+            <button id="btnAction" class="btn btn--primary">Klik untuk aksi</button>
+            <a class="btn btn--ghost" href="contact.html">Ke halaman Contact</a>
+          </div>
+
+          <p class="small-note" id="actionResult" aria-live="polite"></p>
+        </div>
+
+        <div class="hero__card" role="region" aria-label="Informasi ringkas">
+          <h2 class="h3">Quick Checks</h2>
+          <ul class="checklist">
+            <li>✅ Meta description + SEO basic</li>
+            <li>✅ A11y: skip link + aria labels</li>
+            <li>✅ Form sederhana untuk diuji</li>
+            <li>✅ Static assets (CSS/JS) untuk load test</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <h2>Fitur</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>Performance</h3>
+            <p>Gunakan Lighthouse untuk melihat LCP/CLS/INP dan saran optimasi.</p>
+          </article>
+          <article class="card">
+            <h3>Security</h3>
+            <p>Scan menggunakan OWASP ZAP untuk melihat security headers dan konfigurasi dasar.</p>
+          </article>
+          <article class="card">
+            <h3>Usability</h3>
+            <p>Audit accessibility dan lakukan perbaikan seperti alt text, label, dan kontras.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="container">
+        <h2>Demo Form (untuk testing)</h2>
+        <form id="demoForm" class="form" novalidate>
+          <div class="form__row">
+            <label for="name">Nama</label>
+            <input id="name" name="name" type="text" autocomplete="name" required minlength="2" />
+            <small class="error" id="errName"></small>
+          </div>
+
+          <div class="form__row">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required />
+            <small class="error" id="errEmail"></small>
+          </div>
+
+          <div class="form__row">
+            <label for="message">Pesan</label>
+            <textarea id="message" name="message" rows="4" required minlength="5"></textarea>
+            <small class="error" id="errMessage"></small>
+          </div>
+
+          <button class="btn btn--primary" type="submit">Kirim</button>
+          <p class="small-note" id="formResult" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year"></span> TestSite. Dibuat untuk tugas pengujian non-fungsional.</p>
+      <a href="#main">Kembali ke atas</a>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
